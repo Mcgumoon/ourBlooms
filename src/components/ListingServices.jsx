@@ -1,14 +1,21 @@
 import Cards from './Cards';
 import services from '../data/ServiceCardsData';
+import { motion } from 'framer-motion';
 
 
-const ListingServices = ({ item = services}) => {
+const ListingServices = ({ item = services }) => {
   return (
-    <div className='relative w-full items-center bg-white p-4'>
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      transition={{ duration: 0.5, ease: 'easeIn' }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.1 }}
+      className='relative w-full items-center bg-white p-4'
+    >
       <div>
         <ul className='flex flex-col justify-center items-center gap-4'>
           {item.map((service) => (
-            <li  key={service.id} className='border-t border-black w-full  place-items-center p-5'>
+            <li key={service.id} className='border-t border-black w-full  place-items-center p-5'>
               <h2 className='text-2xl text-center font-extrabold font-dancing p-4'>
                 {service.id}
               </h2>
@@ -25,7 +32,7 @@ const ListingServices = ({ item = services}) => {
           ))}
         </ul>
       </div>
-    </div>
+    </motion.div>
   )
 }
 

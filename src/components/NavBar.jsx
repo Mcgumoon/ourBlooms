@@ -42,23 +42,23 @@ const NavBar = () => {
           className="md:hidden flex flex-col items-end"
         >
           <span
-            className={`h-[2px] w-[30px] bg-black rounded-[8px] m-[5px] transition-transform duration-600 ${
-              isMenuOpen ? "rotate-[45deg] translate-x-[7px] translate-y-3" : ""
-            }`}        />
+            className={`h-[2px] w-[30px] bg-black rounded-[8px] m-[5px] transition-transform duration-600 ${isMenuOpen ? "rotate-[45deg] translate-x-[7px] translate-y-3" : ""
+              }`} />
           <span
-            className={`h-[2px] w-[30px] bg-black rounded-[8px] m-[5px] transition-opacity duration-600 ${
-              isMenuOpen ? "opacity-0" : "opacity-100"
-            }`}
+            className={`h-[2px] w-[30px] bg-black rounded-[8px] m-[5px] transition-opacity duration-600 ${isMenuOpen ? "opacity-0" : "opacity-100"
+              }`}
           />
           <span
-            className={`h-[2px] w-[30px] bg-black rounded-[8px] m-[5px] transition-transform duration-600 ${
-              isMenuOpen ? "-rotate-[47deg] translate-x-[7px] -translate-y-3" : ""
-            }`}
+            className={`h-[2px] w-[30px] bg-black rounded-[8px] m-[5px] transition-transform duration-600 ${isMenuOpen ? "-rotate-[47deg] translate-x-[7px] -translate-y-3" : ""
+              }`}
           />
         </button>
 
         {/* desktop menu */}
         <ul className="hidden md:inline-flex flex-row items-center relative">
+          <li className="list-none p-2.5 hover:bg-red-100 transition-colors duration-300 rounded-md">
+            <Link className="no-underline text-black p-2.5" to="/">HOME</Link>
+          </li>
           <li className="list-none p-2.5 hover:bg-red-100 transition-colors duration-300 rounded-md">
             <Link className="no-underline text-black p-2.5" to="/gallery">GALLERY</Link>
           </li>
@@ -80,6 +80,9 @@ const NavBar = () => {
           ${isMenuOpen ? "top-[50px] opacity-100 visible" : "top-[-10px] opacity-0 invisible"}
         `}
       >
+        <li className="list-none p-2.5 hover:bg-red-100 transition-colors duration-300 rounded-md">
+          <Link className="no-underline text-black p-2.5" to="/" onClick={() => setIsMenuOpen(false)}>HOME</Link>
+        </li>
         <li className="list-none p-2.5 hover:bg-red-100 transition-colors duration-300 rounded-md">
           <Link className="no-underline text-black p-2.5" to="/gallery" onClick={() => setIsMenuOpen(false)}>GALLERY</Link>
         </li>

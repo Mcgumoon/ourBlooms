@@ -1,7 +1,6 @@
-import React from 'react'
 import Hero from '../components/Hero'
-import MiniContent from './MiniContent'
-import Listings from './Listings'
+import MiniContent from '../components/MiniContent'
+import Listings from '../components/Listings'
 
 const Home = () => {
     return (

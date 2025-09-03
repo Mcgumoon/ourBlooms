@@ -2,10 +2,8 @@ import './App.css';
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import ScrollToTop from './components/ScrollToTop';
-import AboutUs from './content/AboutUs';
-import Contact from './content/Contact';
-import Gallery from './content/Gallery';
-import Home from './content/Home';
+import {Home, AboutUs, Contact, Gallery} from './content';
+
 import Layout from './Layout';
 
 function App() {
