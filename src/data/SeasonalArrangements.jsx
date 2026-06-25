@@ -8,7 +8,7 @@ import aquatic from '../images/aquaticflower.jpg'
 import lily from '../images/redlily.jpg'
 import tulip from '../images/tulips.jpg';
 
-export default [
+const SeasonalArrangements = [
     {
         id: 1,
         title: 'Dawn Bloom',
@@ -73,3 +73,5 @@ export default [
         alt: 'Still Waters'
     }
 ]
+
+export default SeasonalArrangements;

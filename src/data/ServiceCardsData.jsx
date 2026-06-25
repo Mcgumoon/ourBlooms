@@ -2,7 +2,7 @@ import flowerarch from '../images/flowerarch.jpg';
 import flowerarrangements from '../images/flowerarrangements.jpg';
 import sunflowers from '../images/sunflowers.jpg';
 
-export default [
+const ServiceCardsData = [
         {
             id: 1,
             title: "Floral Installations",
@@ -25,3 +25,5 @@ export default [
             alt: "Custom Floral Concepts"
         }
 ]
+
+export default ServiceCardsData;
