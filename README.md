@@ -1,70 +1,62 @@
-# Getting Started with Create React App
+# Our Blooms (ourblooms)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A single-page React app for a flower shop marketing site.
 
-## Available Scripts
+The app is organized around a small set of routes (Home, About, Contact, Gallery) and composes pages from reusable UI components (hero, cards, carousels, service listings, gallery grids, footer).
 
-In the project directory, you can run:
+## What this project does
 
-### `npm start`
+- **Home (`/`)**: hero + “Who we are” section + an auto-scrolling looping carousel + services preview.
+- **About (`/about`)**: owner/story content with multiple image cards and animated sections.
+- **Gallery (`/gallery`)**: seasonal arrangement listings + services list.
+- **Contact (`/contact`)**: contact intro + a presentational contact form.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **React** (Create React App)
+- **React Router** (`react-router-dom`) for client-side routing
+- **Tailwind CSS** for styling (configured in `tailwind.config.js`)
+- **Framer Motion** for scroll/enter animations
 
-### `npm test`
+## Key repository files
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Routing / composition**
+  - `src/App.jsx` – defines routes
+  - `src/Layout.jsx` – wraps pages with the shared `<NavBar />` and `<Footer />`
+  - `src/content/*` – route-level page components
 
-### `npm run build`
+- **Reusable UI components**
+  - `src/components/NavBar.jsx`
+  - `src/components/Footer.jsx`
+  - `src/components/Hero.jsx`
+  - `src/components/LoopingCarousel.jsx`
+  - `src/components/Cards.jsx`
+  - `src/components/ListingServices.jsx`
+  - `src/components/GalleryArrangements.jsx`
+  - `src/components/ContactForm.jsx`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Data sources**
+  - `src/data/ServiceCardsData.jsx`
+  - `src/data/SeasonalArrangements.jsx`
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Styling**
+  - `src/index.css` – Tailwind directives + animation keyframes (includes the carousel slide animation)
+  - `tailwind.config.js` – Tailwind theme configuration
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Documentation for AI agents
 
-### `npm run eject`
+- `DOCUMENTATION.md` contains a detailed, AI-friendly walkthrough of the project structure and component/data relationships.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Available scripts
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+From the project directory:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- `npm start` – run the app in development mode
+- `npm test` – run tests
+- `npm run build` – build for production
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Notes
 
-## Learn More
+- The UI uses a CSS keyframe (`slide`) applied by the `.animate-slide` class; the looping carousel component relies on this for its motion.
+- The footer layout was tuned for small-screen responsiveness to avoid overflow.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
