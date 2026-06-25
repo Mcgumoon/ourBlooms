@@ -25,7 +25,7 @@ const MiniContent = () => {
 
             <section>
                 <LoopingCarousel />
-                <div className='flex flex-col justify-center items-center text-center p-1'>
+                <div className='p-1 flex flex-col justify-center text-center items-center'>
                     <h2 className='uppercase font-dancing text-3xl font-extrabold max-md:font-bold p-8'>What we do</h2>
                     <h6 className='font-dancing text-2xl max-md:text-xl font-normal p-3'>We bring a touch of that simple magic into your world</h6>
                 </div>

@@ -2,7 +2,7 @@ import Hero from '../components/Hero'
 import MiniContent from '../components/MiniContent'
 import Listings from '../components/Listings'
 
-const Home = () => {
+export default function Home () {
     return (
         <>
             <Hero />
@@ -12,5 +12,3 @@ const Home = () => {
 
     )
 }
-
-export default Home

@@ -14,24 +14,19 @@ const flower = [
 ]
 
 const LoopingCarousel = () => {
-
-    const loopedFlowers = [...flower, ...flower, ...flower];
-
     return (
-        <div className='relative w-full overflow-hidden py-8'>
-            <div className='group'>
-                <ul
-                    className='flex gap-4 w-max
-            animate-[scroll_25s_linear_infinite]
-            '>
-                    {loopedFlowers.map((item, index) => (
-                        <li className='shrink-0 list-none' key={index} aria-hidden={index >= flower.length ? "true" : "false"}>
-                            <Cards image={item.src} alt={item.alt} />
+        <div className='relative w-full overflow-x-hidden justify-around'>
+            <div className='inline-flex animate-slide' id='container'>
+                <ul className='flex gap-4 justify-between'>
+                    {[...flower,...flower].map((item, index) => (
+                        <li className='w-64' key={`a-${index}`} aria-hidden={index >= flower.length ? 'true' : 'false'}>
+                            <Cards image={item.src} alt={item.alt} className=''/>
                         </li>
                     ))}
                 </ul>
             </div>
         </div>
+
     )
 }
 

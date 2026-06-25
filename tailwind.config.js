@@ -24,13 +24,8 @@ module.exports = {
           "0%": { transform: "translateX(0)" },
           "100%": { transform: "translateX(-50%)" }
         },
-        scroll: {
-          "0%": { transform: "translateX(0)" },
-          "100%": { transform: "translateX(-50%)" }
-        }
       },
       animation: {
-        scroll: "scroll 25s linear infinite",
         marquee: "marquee 25s linear infinite",
       }
     },
