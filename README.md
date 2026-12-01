@@ -1,6 +1,8 @@
-# Our Blooms (ourblooms)
+# Our Blooms
 
 A single-page React app for a flower shop marketing site.
+
+**🔗 Live demo:** [our-blooms-shop.vercel.app](https://our-blooms-shop.vercel.app)
 
 The app is organized around a small set of routes (Home, About, Contact, Gallery) and composes pages from reusable UI components (hero, cards, carousels, service listings, gallery grids, footer).
 
